@@ -1,0 +1,17 @@
+{
+  "name": "orkosi",
+  "displayName": "Orkosi",
+  "description": "Build, run and follow products on Orkosi from Claude Code: the Orkosi MCP server (products, tasks, approvals, reports, credits) and a skill that tells Claude how to use it.",
+  "author": {
+    "name": "Orkosi",
+    "url": "https://orkosi.com"
+  },
+  "homepage": "https://orkosi.com/build-with/claude",
+  "repository": "https://github.com/Orkosi/orkosi-claude-plugin",
+  "documentationUrl": "https://orkosi.com/docs/ai-agents",
+  "supportUrl": "https://orkosi.com/support",
+  "privacyPolicyUrl": "https://orkosi.com/privacy",
+  "termsOfServiceUrl": "https://orkosi.com/terms",
+  "license": "MIT",
+  "keywords": ["orkosi", "mcp", "products", "tasks", "deploy", "hosting"]
+}
