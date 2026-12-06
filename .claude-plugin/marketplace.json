@@ -1,0 +1,15 @@
+{
+  "name": "orkosi",
+  "description": "The Orkosi plugin for Claude Code: build, run and follow products on Orkosi.",
+  "owner": {
+    "name": "Orkosi",
+    "url": "https://orkosi.com"
+  },
+  "plugins": [
+    {
+      "name": "orkosi",
+      "source": "./",
+      "description": "The Orkosi MCP server and a skill that tells Claude how to build, run and follow products with it."
+    }
+  ]
+}
