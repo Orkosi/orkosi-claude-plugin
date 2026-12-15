@@ -4,8 +4,8 @@ A [Claude Code](https://code.claude.com) plugin that connects Claude to [Orkosi]
 
 What it adds:
 
-- The Orkosi MCP server (`https://orkosi.com/api/v1/public/mcp`, Streamable HTTP, sign-in with OAuth), declared in `.mcp.json`.
-- The skill `/orkosi:products` ([`skills/products/SKILL.md`](skills/products/SKILL.md)): a short guide that tells Claude how to plan work, create products and tasks, follow them, and ask you before anything that publishes or spends.
+- The Orkosi MCP server (`https://orkosi.com/api/v1/public/mcp/claude`, Streamable HTTP, sign-in with OAuth), declared in `.mcp.json`. It is the address of Orkosi's listing in Claude's connector directory, with the same tools.
+- The skill `/orkosi:products` ([`skills/products/SKILL.md`](skills/products/SKILL.md)): a short guide that tells Claude how to plan work, create products and tasks, follow them, and show you a change that publishes, sends or deploys before it is made.
 
 This repository is also its own marketplace (`.claude-plugin/marketplace.json`), so it installs with two commands.
 
@@ -34,8 +34,8 @@ Type `/mcp` in Claude Code, pick the Orkosi server (listed as `plugin:orkosi:ork
 The plugin carries no key and asks for none. To use an API key instead of the sign-in (scripts, CI), skip the plugin and add the server yourself with a key created in the Orkosi app under **Integrations, API**:
 
 ```bash
-claude mcp add --transport http orkosi https://orkosi.com/api/v1/public/mcp \
-  --header "Authorization: Bearer $ORKOSI_API_KEY"
+claude mcp add --transport http orkosi https://orkosi.com/api/v1/public/mcp/claude \
+  --header "Authorization: Bearer YOUR_API_KEY"
 ```
 
 ## What Claude can then do
@@ -48,7 +48,7 @@ Ask in plain words, or start with `/orkosi:products`:
 - "Approve the task that is waiting, then give me its report."
 - "How many credits do I have left?"
 
-Claude can create and follow products and tasks, answer or approve what a task waits on, read reports, costs and credits, and run the free tools. A connection approved with workspace access can also read deployments, logs, analytics, social posts, ads and e-mail. Anything that publishes, spends or deletes is proposed first: Claude shows you exactly what would happen and acts only after you say yes. Creating a product or a task is real, and tasks spend credits when they run.
+Claude can create and follow products and tasks, answer or approve what a task waits on, read reports, costs and credits, and run the free tools. A connection approved with workspace access can also read deployments, logs, analytics, social posts, ads and e-mail. Publishing, scheduling, sending, deploying, ad changes and changes to a task are proposed first: Claude shows you exactly what would happen and acts only after you say yes. Creating a product or a task, and answering or approving what a task waits on, start at once and use the credits of your workspace. Renaming, pausing or archiving a product and saving a private blog draft also take effect at once.
 
 Sign-in, API keys, billing and team members stay in the Orkosi app.
 

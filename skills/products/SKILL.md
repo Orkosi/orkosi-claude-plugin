@@ -10,7 +10,7 @@ Orkosi plans, builds, tests, deploys and hosts a product from plain-language tas
 ## First
 
 1. If the `orkosi_*` tools are missing, the server is not signed in. Ask the person to run `/mcp`, pick the Orkosi server and sign in. Do not invent results.
-2. Read the server's own playbook once: the prompt `how_orkosi_works`, or the resource `orkosi://playbook`. It is kept current with the server and lists every tool; this skill is the short version.
+2. Read the server's own playbook once: the prompt `how_orkosi_works`. It is kept current with the server; this skill is the short version.
 3. Call `orkosi_whoami` (workspace, plan, credit balance), then `orkosi_list_products`. Find the product the person means by its name. Never ask for a product id, a task id or an API key.
 
 ## The loop
@@ -21,9 +21,13 @@ Orkosi plans, builds, tests, deploys and hosts a product from plain-language tas
 4. **Decide.** A task in `pending_approval` waits for `orkosi_approve_task` (approve or reject, with a note). A task in `waiting_for_user` has asked a question: relay it, then send the answer with `orkosi_answer_task`.
 5. **Report.** When a task is `done` or `failed`, read `orkosi_get_report` and summarise it: what changed, the pull request URL, the product URL.
 
-## Anything that publishes, spends or deletes
+## Changes that wait for a yes
 
-Some tools change nothing by themselves: cancelling or deleting a task, deploying, publishing a post, an ad campaign or an e-mail, connecting a domain. They answer `needs_confirmation` with a `confirmation_id`, a summary and facts. Show the person exactly that, ask for a clear yes, and only then call `orkosi_confirm_action` with the `confirmation_id` (send `decision: "cancel"` when they say no). Never confirm on your own and never say it happened before `orkosi_confirm_action` answered.
+Some tools change nothing by themselves: editing, cancelling, pausing or retrying a task, deploying, publishing or scheduling a post, an article, an ad campaign or an e-mail, connecting a domain. They answer `needs_confirmation` with a `confirmation_id`, a summary and facts. Show the person exactly that, ask for a clear yes, and only then call `orkosi_confirm_action` with the `confirmation_id` (send `decision: "cancel"` when they say no). Never confirm on your own and never say it happened before `orkosi_confirm_action` answered.
+
+## Changes that act at once
+
+The other tools that change something do it the moment they are called: creating a product or a task (`orkosi_build_product`, `orkosi_create_product`, `orkosi_create_task`), answering or deciding what a task waits on (`orkosi_answer_task`, `orkosi_approve_task`), renaming, pausing or archiving a product (`orkosi_update_product`, `orkosi_archive_product`) and saving a blog draft (`orkosi_draft_blog_article`). Tell the person what you are about to do first. Rejecting a task cancels it, archiving a product takes its hosting down, and saving a draft again writes over its text: ask for a clear yes before each of those.
 
 ## When something is refused
 

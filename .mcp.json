@@ -2,7 +2,7 @@
   "mcpServers": {
     "orkosi": {
       "type": "http",
-      "url": "https://orkosi.com/api/v1/public/mcp"
+      "url": "https://orkosi.com/api/v1/public/mcp/claude"
     }
   }
 }
