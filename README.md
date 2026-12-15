@@ -5,7 +5,7 @@ A [Claude Code](https://code.claude.com) plugin that connects Claude to [Orkosi]
 What it adds:
 
 - The Orkosi MCP server (`https://orkosi.com/api/v1/public/mcp`, Streamable HTTP, sign-in with OAuth), declared in `.mcp.json`.
-- The skill `/orkosi:products` (`skills/products/SKILL.md`): a short guide that tells Claude how to plan work, create products and tasks, follow them, and ask you before anything that publishes or spends.
+- The skill `/orkosi:products` ([`skills/products/SKILL.md`](skills/products/SKILL.md)): a short guide that tells Claude how to plan work, create products and tasks, follow them, and ask you before anything that publishes or spends.
 
 This repository is also its own marketplace (`.claude-plugin/marketplace.json`), so it installs with two commands.
 
