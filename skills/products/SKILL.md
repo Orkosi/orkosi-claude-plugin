@@ -10,8 +10,7 @@ Orkosi plans, builds, tests, deploys and hosts a product from plain-language tas
 ## First
 
 1. If the `orkosi_*` tools are missing, the server is not signed in. Ask the person to run `/mcp`, pick the Orkosi server and sign in. Do not invent results.
-2. Read the server's own playbook once: the prompt `how_orkosi_works`. It is kept current with the server; this skill is the short version.
-3. Call `orkosi_whoami` (workspace, plan, credit balance), then `orkosi_list_products`. Find the product the person means by its name. Never ask for a product id, a task id or an API key.
+2. Call `orkosi_whoami` (workspace, plan, credit balance), then `orkosi_list_products`. Find the product the person means by its name. Never ask for a product id, a task id or an API key.
 
 ## The loop
 

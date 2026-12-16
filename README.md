@@ -7,6 +7,8 @@ What it adds:
 - The Orkosi MCP server (`https://orkosi.com/api/v1/public/mcp/claude`, Streamable HTTP, sign-in with OAuth), declared in `.mcp.json`. It is the address of Orkosi's listing in Claude's connector directory, with the same tools.
 - The skill `/orkosi:products` ([`skills/products/SKILL.md`](skills/products/SKILL.md)): a short guide that tells Claude how to plan work, create products and tasks, follow them, and show you a change that publishes, sends or deploys before it is made.
 
+What it does not do: it runs no code on your machine (no hooks, no commands, no scripts), installs no package and reads no file. Its skill is a text in this repository and takes no instructions from anywhere else. The only thing that leaves your machine is what Claude sends to the Orkosi server above when it calls one of its tools, after you have signed in and approved the connection.
+
 This repository is also its own marketplace (`.claude-plugin/marketplace.json`), so it installs with two commands.
 
 ## Install
@@ -54,7 +56,7 @@ Sign-in, API keys, billing and team members stay in the Orkosi app.
 
 ## The skill on its own
 
-The plugin's skill is deliberately short and points Claude at the playbook the server itself carries. The full skill, with every tool listed and a REST script for use without the connector, is a separate repository: [Orkosi/orkosi-skill](https://github.com/Orkosi/orkosi-skill).
+The plugin's skill is deliberately short and complete in itself. The full skill, with every tool listed and a REST script for use without the connector, is a separate repository: [Orkosi/orkosi-skill](https://github.com/Orkosi/orkosi-skill).
 
 ## Links
 

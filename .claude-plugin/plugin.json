@@ -1,7 +1,7 @@
 {
   "name": "orkosi",
   "displayName": "Orkosi",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Build, run and follow products on Orkosi from Claude Code: the Orkosi MCP server (products, tasks, approvals, reports, credits) and a skill that tells Claude how to use it.",
   "author": {
     "name": "Orkosi",
