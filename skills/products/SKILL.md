@@ -5,11 +5,11 @@ description: Build, change and follow software products on Orkosi with the orkos
 
 # Build on Orkosi
 
-Orkosi plans, builds, tests, deploys and hosts a product from plain-language tasks. This plugin connects the `orkosi` MCP server; its tools are named `orkosi_*`. Use them for everything about Orkosi. Do not call the Orkosi API with curl or code: the server is already signed in, and a key would end up in the conversation.
+Orkosi plans, builds, tests, deploys and hosts a product from plain-language tasks. This plugin connects the `orkosi` MCP server; its tools are named `orkosi_*`. Use them for everything about Orkosi. Do not reach the Orkosi API any other way: the server is already signed in, and a key would end up in the conversation.
 
 ## First
 
-1. If the `orkosi_*` tools are missing, the server is not signed in. Ask the person to run `/mcp`, pick the Orkosi server and sign in. Do not invent results.
+1. If the `orkosi_*` tools are missing, the server is not signed in. Ask the person to open the list of MCP servers in Claude Code, pick the Orkosi server and sign in. Do not invent results.
 2. Call `orkosi_whoami` (workspace, plan, credit balance), then `orkosi_list_products`. Find the product the person means by its name. Never ask for a product id, a task id or an API key.
 
 ## The loop
@@ -30,4 +30,4 @@ The other tools that change something do it the moment they are called: creating
 
 ## When something is refused
 
-Report what the tool answered in plain words and propose the next step: a 402 names the plan or the credits that are missing (`orkosi_get_payment_link` gives the link the person pays on), a 400 names the field or the quality rule, a 429 means wait. To connect a social account, an ad account or an app, give the person the link from `orkosi_get_connect_link`; never ask for a password, a token or a key. Sign-in, API keys, billing and team members are changed by the person in the Orkosi app (https://orkosi.com/app).
+Report what the tool answered in plain words and propose the next step: a 402 names the plan or the credits that are missing (`orkosi_get_payment_link` gives the link the person pays on), a 400 names the field or the quality rule, a 429 means wait. To connect a social account, an ad account or an app, give the person the link from `orkosi_get_connect_link`; never ask for a password, a token or a key. Sign-in, API keys, billing and team members are changed by the person in the Orkosi app.
