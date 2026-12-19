@@ -2,7 +2,7 @@
   "name": "orkosi",
   "displayName": "Orkosi",
   "version": "1.0.2",
-  "description": "Build, run and follow products on Orkosi from Claude Code: the Orkosi MCP server (products, tasks, approvals, reports, credits) and a skill that tells Claude how to use it.",
+  "description": "Work on a website's search, social posts, blog, ads and e-mail, and build, host and run web apps on Orkosi, from Claude Code: the Orkosi MCP server and a skill that tells Claude how to use it.",
   "author": {
     "name": "Orkosi",
     "url": "https://orkosi.com"
